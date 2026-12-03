@@ -1,0 +1,8 @@
+services:
+  app:
+    image: lldap/lldap:2026-09-22-debian-rootless
+    ports:
+      - "17170"
+    volumes:
+      - /data
+    restart: unless-stopped
